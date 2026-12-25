@@ -82,25 +82,11 @@
 - *模板宏文档化*：为 `<type_traits>` 中用于批量生成函数模板特化的宏（`_EMIT_CDECL`、`_EMIT_CLRCALL`、`_EMIT_FASTCALL`、`_EMIT_VECTORCALL` 等）补充注释，说明各调用约定在 x86 / x64 等平台上的适用条件。
 - *宏族语义说明*：为 `_NON_MEMBER_CALL`、`_MEMBER_CALL`、`_CLASS_DEFINE_CV_REF_NOEXCEPT` 等组合宏补充说明，明确其按 cv 限定符、引用限定符与 `noexcept` 规格展开特化的行为，并标注旧宏仅用于兼容既有代码（Closes #348）。
 
-#fa-fmt #repo-link(
-  "https://github.com/fmtlib/fmt",
-  "fmtlib/fmt : C++ 格式化库 | Contributor",
-)
-
 == #fa-wrench 专业技能
 
-#sidebar(
-  [C++
-
-  Python
-
-  MySQL],
-  [
-  - *C++*：熟悉基础语法与 STL 常用容器（`vector`、`map`、`set`、`string` 等）及常用算法（排序、二分查找、去重等）的使用，具备良好的编码习惯
-  - *Python*：熟悉基础语法与内置数据结构，能够使用标准库编写脚本处理日常问题
-  - *MySQL*：掌握数据库基本概念与常用 SQL 操作，熟悉增删改查、条件查询、分组聚合与多表连接
-  ]
-)
+- *C++*：较为熟悉 C++ 语法与 STL 标准库，能够使用 `vector`、`map`、`set`、`string` 等常用容器及排序、二分查找、去重等算法解决编程问题，具备良好的编码习惯
+- *Python*：熟悉基础语法与内置数据结构，能够使用标准库编写脚本处理日常问题
+- *MySQL*：掌握数据库基本概念与常用 SQL 操作，熟悉增删改查、条件查询、分组聚合与多表连接
 
 == #fa-code 项目经历
 
