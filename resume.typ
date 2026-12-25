@@ -63,6 +63,25 @@
 
 #let repo-link(url, name) = link(url)[#text(weight: "bold")[#name]]
 
+== #fa-award 算法竞赛
+
+#logo-icpc #text(weight: "bold")[ICPC 国际大学生程序设计竞赛（International Collegiate Programming Contest）]
+
+- 2025 ICPC 亚洲区域赛（香港站）铜牌（The 2025 ICPC Asia Hong Kong Regional Contest · Bronze Medal）
+- 2025 四川省大学生程序设计竞赛（2025 Sichuan Provincial Collegiate Programming Contest）铜牌
+
+#logo-ccpc #text(weight: "bold")[CCPC 中国大学生程序设计竞赛（China Collegiate Programming Contest）]
+
+- 2025 年中国大学生程序设计竞赛 四川省大学生程序设计竞赛铜奖（Bronze Medal）
+
+#logo-lanqiao #text(weight: "bold")[蓝桥杯全国大学生软件和信息技术大赛]
+
+- 第十七届蓝桥杯全国大学生软件和信息技术大赛软件赛—Python 程序设计全国总决赛一等奖
+
+#logo-baidu-star #text(weight: "bold")[百度之星程序设计大赛（Baidu Star）]
+
+- 第 22 届百度之星程序设计大赛省赛（人才专项赛道）金奖
+
 == #fa-opensource 开源贡献
 
 #fa-llvm #repo-link(
@@ -91,22 +110,3 @@
 == #fa-code 项目经历
 
 // TODO: 项目经历暂时留空
-
-== #fa-award 算法竞赛
-
-#logo-icpc #text(weight: "bold")[ICPC 国际大学生程序设计竞赛（International Collegiate Programming Contest）]
-
-- 2025 ICPC 亚洲区域赛（香港站）铜牌（The 2025 ICPC Asia Hong Kong Regional Contest · Bronze Medal）
-- 2025 四川省大学生程序设计竞赛（2025 Sichuan Provincial Collegiate Programming Contest）铜牌
-
-#logo-ccpc #text(weight: "bold")[CCPC 中国大学生程序设计竞赛（China Collegiate Programming Contest）]
-
-- 2025 年中国大学生程序设计竞赛 四川省大学生程序设计竞赛铜奖（Bronze Medal）
-
-#logo-lanqiao #text(weight: "bold")[蓝桥杯全国大学生软件和信息技术大赛]
-
-- 第十七届蓝桥杯全国大学生软件和信息技术大赛软件赛—Python 程序设计全国总决赛一等奖
-
-#logo-baidu-star #text(weight: "bold")[百度之星程序设计大赛（Baidu Star）]
-
-- 第 22 届百度之星程序设计大赛省赛（人才专项赛道）金奖
