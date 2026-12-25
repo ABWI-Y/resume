@@ -67,7 +67,7 @@
 
 #logo-icpc #text(weight: "bold")[ICPC 国际大学生程序设计竞赛（International Collegiate Programming Contest）]
 
-- 2025 ICPC 亚洲区域赛（香港站）铜牌（The 2025 ICPC Asia Hong Kong Regional Contest · Bronze Medal）
+- 2025 ICPC *亚洲区域赛（香港站）铜牌*（The 2025 ICPC Asia Hong Kong Regional Contest · Bronze Medal）
 - 2025 四川省大学生程序设计竞赛（2025 Sichuan Provincial Collegiate Programming Contest）铜牌
 
 #logo-ccpc #text(weight: "bold")[CCPC 中国大学生程序设计竞赛（China Collegiate Programming Contest）]
@@ -76,11 +76,11 @@
 
 #logo-lanqiao #text(weight: "bold")[蓝桥杯全国大学生软件和信息技术大赛]
 
-- 第十七届蓝桥杯全国大学生软件和信息技术大赛软件赛—Python 程序设计全国总决赛一等奖
+- 第十七届蓝桥杯全国大学生软件和信息技术大赛软件赛—Python 程序设计*全国总决赛一等奖*
 
 #logo-baidu-star #text(weight: "bold")[百度之星程序设计大赛（Baidu Star）]
 
-- 第 22 届百度之星程序设计大赛省赛（人才专项赛道）金奖
+- 第 22 届百度之星程序设计大赛省赛（人才专项赛道）*金奖*
 
 == #fa-opensource 开源贡献
 
@@ -103,7 +103,7 @@
 
 == #fa-wrench 专业技能
 
-- *C++*：较为熟悉 C++ 语法与 STL 标准库，能够使用 `vector`、`map`、`set`、`string` 等常用容器及排序、二分查找、去重等算法解决编程问题，具备良好的编码习惯
+- *C++*：较为熟悉 C++ 语法与 STL 标准库，能够使用 `vector`、`map`、`set`、`string` 等常用容器及常用算法解决编程问题，具备良好的编码习惯
 - *Python*：熟悉基础语法与内置数据结构，能够使用标准库编写脚本处理日常问题
 - *MySQL*：掌握数据库基本概念与常用 SQL 操作，熟悉增删改查、条件查询、分组聚合与多表连接
 
